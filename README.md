@@ -41,7 +41,7 @@ authentication and CRUD operations, and continuously improving my development sk
 ### 🗄️ Database
 
 <p align="left">
-  <img src="https://skillicons.dev/icons?i=sqlserver&theme=dark" width="60" />
+  <img src="https://img.shields.io/badge/Microsoft%20SQL%20Server-CC2927?style=for-the-badge&logo=microsoftsqlserver&logoColor=white" />
 </p>
 ### 🔧 Development Tools
 
