@@ -1,113 +1,161 @@
 # Hi, I'm Mohammed Aman 👋
 
-### Aspiring .NET Developer
+### 💻 Aspiring .NET Developer
 
-BCA graduate with hands-on experience building web applications using **C#, ASP.NET Core MVC, SQL Server, HTML, CSS, and JavaScript**.
+BCA graduate focused on building practical web applications using
+**C#, ASP.NET Core MVC, SQL Server, HTML, CSS and JavaScript.**
 
-I enjoy developing practical applications, working with databases, implementing authentication and CRUD operations, and continuously improving my software development skills.
+I enjoy building real-world projects, working with databases, implementing
+authentication and CRUD operations, and continuously improving my development skills.
 
 ---
 
 ## 👨‍💻 About Me
 
-- 🎓 Bachelor of Computer Applications (BCA) graduate
+- 🎓 BCA Graduate
 - 💻 Aspiring .NET Developer
-- 🔹 Interested in backend and web application development
-- 🔹 Hands-on experience with ASP.NET Core MVC and C#
-- 🔹 Comfortable working with SQL Server and database-driven applications
-- 🔹 Currently improving my .NET development and problem-solving skills
-- 🔎 Open to entry-level .NET Developer opportunities
+- 🔹 Interested in Web Application Development
+- 🔹 Hands-on experience with C# and ASP.NET Core MVC
+- 🔹 Experience building database-driven web applications
+- 🔹 Interested in backend development and application architecture
+- 🔎 Looking for entry-level .NET Developer opportunities
 
 ---
 
 ## 🛠️ Tech Stack
 
-### Languages
-- C#
-- SQL
-- JavaScript
-- HTML
-- CSS
+### 💻 Languages
 
-### Frameworks & Technologies
-- ASP.NET Core MVC
-- ASP.NET MVC
-- SQL Server
-- Bootstrap
+<p align="left">
+  <img src="https://skillicons.dev/icons?i=cs,html,css,js,sql" />
+</p>
 
-### Tools
-- Visual Studio
-- Git
-- GitHub
+### 🚀 Frameworks & Technologies
+
+<p align="left">
+  <img src="https://skillicons.dev/icons?i=dotnet,bootstrap" />
+</p>
+
+
+
+### 🗄️ Database
+
+<p align="left">
+  <img src="https://skillicons.dev/icons?i=sqlserver&theme=dark" width="60" />
+</p>
+### 🔧 Development Tools
+
+<p align="left">
+  <img src="https://skillicons.dev/icons?i=visualstudio,vscode,git,github" />
+</p>
+
+### 🎨 Currently Exploring
+
+<p align="left">
+  <img src="https://skillicons.dev/icons?i=tailwind" />
+</p>
 
 ---
 
-## 🚀 Projects
+## 🚀 Featured Projects
 
 ### 🏥 Hospital Service Web Application
 
-A web-based hospital service application developed using **ASP.NET Core MVC, C#, and SQL Server**.
+A web-based hospital service application developed using
+**ASP.NET Core MVC, C#, and SQL Server.**
 
-**Key Features:**
-- User registration and login
-- Session-based login state management
-- Role-based access for Admin and User accounts
-- Doctor management with CRUD operations
-- User management
-- Appointment booking and appointment tracking
-- Doctor selection and time-slot selection
-- Appointment status management
-- Admin dashboard
-- Contact message management
-- Responsive MVC views using HTML, CSS, JavaScript, and Bootstrap
+#### Key Features
 
-**Technologies:**  
-`C#` `ASP.NET Core MVC` `SQL Server` `HTML` `CSS` `JavaScript` `Bootstrap`
+- 👤 User registration and login
+- 🔐 Session-based login state management
+- 🛡️ Role-based access for Admin and User accounts
+- 👨‍⚕️ Doctor management with CRUD operations
+- 📅 Appointment booking and tracking
+- 🕐 Doctor selection and time-slot selection
+- 📊 Appointment status management
+- 🧑‍💼 Admin dashboard
+- 💬 Contact message management
+- 📱 Responsive MVC views
+
+**Tech:** `C#` `ASP.NET Core MVC` `SQL Server` `HTML` `CSS` `JavaScript` `Bootstrap`
+
+🔗 [View Hospital Service Web Application](https://github.com/aman-offics/Hospital-Service-Web-Application)
 
 ---
 
 ### 💪 Gym Management System
 
-A web-based gym management application developed using **ASP.NET MVC, C#, and SQL Server**.
+A web-based gym management application developed using
+**ASP.NET MVC and C#.**
 
-**Key Features:**
-- User registration and login
-- Session-based authentication
-- Membership plan management
-- Membership joining and cancellation
-- Active membership tracking
-- Appointment and booking management
-- Admin dashboard
-- CRUD operations for users and membership plans
-- Search, filtering, status management, and pagination
+#### Key Features
 
-**Technologies:**  
-`C#` `ASP.NET MVC` `SQL Server` `HTML` `CSS` `JavaScript`
+- 👤 User registration and login
+- 🔐 Session-based authentication
+- 🏋️ Membership plan management
+- 📋 Membership joining and cancellation
+- 📊 Active membership tracking
+- 📅 Appointment and booking management
+- 🧑‍💼 Admin dashboard
+- 🔄 CRUD operations
+- 🔎 Search and filtering
+- 📄 Pagination and status management
+
+**Tech:** `C#` `ASP.NET MVC` `HTML` `CSS` `JavaScript`
+
+🔗 [View Gym Management System](https://github.com/aman-offics/Gym-Management-System)
 
 ---
 
 ## 📚 Currently Learning
+
+<p align="left">
+  <img src="https://skillicons.dev/icons?i=dotnet,cs,sql,git,github" />
+</p>
 
 - ASP.NET Core MVC
 - C# and Object-Oriented Programming
 - SQL and Database Management
 - Web Application Development
 - Git and GitHub
-- Software Development Best Practices
+- Problem Solving
 
 ---
 
-## 🎯 Career Goal
+## 🎯 Career Focus
 
-I am currently looking for an **entry-level .NET Developer / Junior .NET Developer** opportunity where I can apply my technical skills, work on real-world applications, and continue growing as a software developer.
+I'm currently focused on starting my career as a:
+
+**Junior .NET Developer | .NET Developer | ASP.NET Core Developer**
+
+I am looking for opportunities where I can work on real-world applications,
+strengthen my development skills, and grow as a software developer.
+
+---
+
+## 📊 GitHub Activity
+
+<p align="center">
+  <img src="https://github-readme-stats.vercel.app/api?username=aman-offics&show_icons=true&hide_border=true&theme=transparent" height="165"/>
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=aman-offics&layout=compact&hide_border=true&theme=transparent" height="165"/>
+</p>
 
 ---
 
 ## 🤝 Connect With Me
 
-- 💼 LinkedIn: Mohammed Aman
-- 💻 GitHub: aman-offics
+<p align="left">
+  <a href="https://github.com/aman-offics">
+    <img src="https://skillicons.dev/icons?i=github" width="48"/>
+  </a>
+  &nbsp;&nbsp;
+  <a href="https://www.linkedin.com/in/mohammed-aman-a-9651542a4/">
+    <img src="https://skillicons.dev/icons?i=linkedin" width="48"/>
+  </a>
+</p>
 
 ---
 
-⭐ Thanks for visiting my profile!
+### ⭐ Thanks for visiting my profile!
+
+**Always learning. Always building. 🚀**
