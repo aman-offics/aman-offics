@@ -133,13 +133,11 @@ strengthen my development skills, and grow as a software developer.
 
 ---
 
-## 📊 GitHub Activity
+## 📈 GitHub Activity
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=aman-offics&show_icons=true&hide_border=true&theme=transparent" height="165"/>
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=aman-offics&layout=compact&hide_border=true&theme=transparent" height="165"/>
+  <img src="https://github-readme-activity-graph.vercel.app/graph?username=aman-offics&theme=github-compact&hide_border=true&area=true" width="100%" />
 </p>
-
 ---
 
 ## 🤝 Connect With Me
